@@ -147,4 +147,4 @@
             name: '@deepseek-ai/dsh-plugin-market/tools'
             disabled: true
           - id: purge-prompt
-            name: '/data2/work/lht/study/26.12/my-dsh-purge-lite/index.mjs'
+            name: '/data2/work/lht/study/26.12/my-dsh-purge-lite/plugins/dsh-purge-lite/index.mjs'
